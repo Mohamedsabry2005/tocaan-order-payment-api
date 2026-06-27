@@ -57,6 +57,18 @@ Expected response:
 php artisan test
 ```
 
+## Domain Foundation
+
+Domain models are now in place for orders, order items, and payments.
+
+Enums added:
+
+- `OrderStatus`
+- `PaymentStatus`
+- `PaymentMethod`
+
+Order and payment API endpoints are not implemented yet in this phase.
+
 ## Roadmap
 
 Later phases will add order management, payment processing, strategy-based payment gateways, and Postman documentation.
