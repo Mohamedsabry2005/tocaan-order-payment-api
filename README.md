@@ -69,6 +69,25 @@ Enums added:
 
 Order and payment API endpoints are not implemented yet in this phase.
 
+## Payment Gateway Architecture
+
+Payment gateway architecture is now implemented for simulated gateway processing.
+
+Supported simulated gateways:
+
+- `credit_card`
+- `paypal`
+
+### Adding a New Payment Gateway
+
+1. Add a new enum value in `PaymentMethod`.
+2. Create a new class implementing `PaymentGatewayInterface`.
+3. Add config values in `config/payment_gateways.php`.
+4. Register the gateway in `PaymentGatewayFactory`.
+5. Add tests.
+
+No controller changes are required to add a new gateway.
+
 ## Roadmap
 
 Later phases will add order management, payment processing, strategy-based payment gateways, and Postman documentation.
