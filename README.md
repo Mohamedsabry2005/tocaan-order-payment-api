@@ -6,7 +6,7 @@ A Laravel-based backend API prepared for incremental delivery of authentication,
 
 - Laravel
 - MySQL
-- JWT Authentication (planned)
+- JWT Authentication
 - PHPUnit
 
 ## Setup
@@ -15,8 +15,27 @@ A Laravel-based backend API prepared for incremental delivery of authentication,
 composer install
 cp .env.example .env
 php artisan key:generate
+php artisan jwt:secret
 php artisan migrate
 php artisan serve
+```
+
+## Authentication
+
+JWT authentication is now implemented.
+
+Endpoints:
+
+- `POST /api/v1/auth/register`
+- `POST /api/v1/auth/login`
+- `GET /api/v1/auth/me`
+- `POST /api/v1/auth/logout`
+- `POST /api/v1/auth/refresh`
+
+Authorization header:
+
+```text
+Authorization: Bearer {token}
 ```
 
 ## Health Check
@@ -32,6 +51,12 @@ Expected response:
 }
 ```
 
+## Tests
+
+```bash
+php artisan test
+```
+
 ## Roadmap
 
-Later phases will add JWT authentication, order management, payment processing, strategy-based payment gateways, automated tests, and Postman documentation.
+Later phases will add order management, payment processing, strategy-based payment gateways, and Postman documentation.
