@@ -21,7 +21,7 @@ php artisan serve
 
 ## Health Check
 
-`GET /api/health`
+`GET /api/v1/health`
 
 Expected response:
 
