@@ -111,6 +111,7 @@ class PaymentApiTest extends TestCase
             ->assertStatus(Response::HTTP_UNAUTHORIZED)
             ->assertExactJson([
                 'message' => 'Unauthenticated.',
+                'errors' => [],
             ]);
     }
 

@@ -4,6 +4,10 @@ namespace App\Support;
 
 class ApiMessages
 {
+    public const UNAUTHENTICATED = 'Unauthenticated.';
+    public const RESOURCE_NOT_FOUND = 'Resource not found.';
+    public const VALIDATION_FAILED = 'The given data was invalid.';
+    public const SERVER_ERROR = 'Server error.';
     public const AUTH_REGISTERED = 'User registered successfully.';
     public const AUTH_LOGGED_IN = 'Login successful.';
     public const AUTH_INVALID_CREDENTIALS = 'Invalid credentials.';

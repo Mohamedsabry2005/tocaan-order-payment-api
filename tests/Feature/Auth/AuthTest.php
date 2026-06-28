@@ -110,6 +110,7 @@ class AuthTest extends TestCase
             ->assertStatus(Response::HTTP_UNAUTHORIZED)
             ->assertExactJson([
                 'message' => 'Unauthenticated.',
+                'errors' => [],
             ]);
     }
 
@@ -120,6 +121,7 @@ class AuthTest extends TestCase
             ->assertStatus(Response::HTTP_UNAUTHORIZED)
             ->assertExactJson([
                 'message' => 'Unauthenticated.',
+                'errors' => [],
             ]);
     }
 
