@@ -16,4 +16,9 @@ class ApiMessages
     public const ORDER_UPDATED = 'Order updated successfully.';
     public const ORDER_DELETED = 'Order deleted successfully.';
     public const ORDER_CANNOT_BE_DELETED = 'Order cannot be deleted because it has associated payments.';
+    public const PAYMENTS_RETRIEVED = 'Payments retrieved successfully.';
+    public const PAYMENT_RETRIEVED = 'Payment retrieved successfully.';
+    public const PAYMENT_PROCESSED = 'Payment processed successfully.';
+    public const PAYMENT_ORDER_RETRIEVED = 'Order payments retrieved successfully.';
+    public const PAYMENT_ORDER_NOT_CONFIRMED = 'Payment can only be processed for confirmed orders.';
 }

@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\V1\PaymentController;
 use App\Http\Controllers\Api\V1\OrderController;
 use App\Http\Controllers\Api\V1\Auth\AuthController;
 use Illuminate\Support\Facades\Route;
@@ -29,5 +30,12 @@ Route::prefix('v1')->name('api.v1.')->group(function () {
         Route::get('/{order}', [OrderController::class, 'show'])->name('show');
         Route::put('/{order}', [OrderController::class, 'update'])->name('update');
         Route::delete('/{order}', [OrderController::class, 'destroy'])->name('destroy');
+        Route::post('/{order}/payments', [PaymentController::class, 'store'])->name('payments.store');
+        Route::get('/{order}/payments', [PaymentController::class, 'orderPayments'])->name('payments.index');
+    });
+
+    Route::middleware('auth:api')->prefix('payments')->name('payments.')->group(function () {
+        Route::get('/', [PaymentController::class, 'index'])->name('index');
+        Route::get('/{payment}', [PaymentController::class, 'show'])->name('show');
     });
 });

@@ -67,7 +67,29 @@ Enums added:
 - `PaymentStatus`
 - `PaymentMethod`
 
-Order and payment API endpoints are not implemented yet in this phase.
+## Order API
+
+Order management is implemented under `/api/v1/orders`.
+
+## Payment API
+
+Payment API is now implemented.
+
+Endpoints:
+
+- `POST /api/v1/orders/{order}/payments`
+- `GET /api/v1/payments`
+- `GET /api/v1/payments/{payment}`
+- `GET /api/v1/orders/{order}/payments`
+
+Supported simulated payment methods:
+
+- `credit_card`
+- `paypal`
+
+Business rule:
+
+- Payments can only be processed for confirmed orders.
 
 ## Payment Gateway Architecture
 
@@ -90,4 +112,4 @@ No controller changes are required to add a new gateway.
 
 ## Roadmap
 
-Later phases will add order management, payment processing, strategy-based payment gateways, and Postman documentation.
+Later phases will add richer payment features, strategy-based gateway expansion, and Postman documentation.
